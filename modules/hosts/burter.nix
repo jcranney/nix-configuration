@@ -18,7 +18,7 @@
             "steam-unwrapped"
            ];
       programs.steam.enable = true;
-      networking.firewall.allowedTCPPorts = [ 44020 ];
+      networking.firewall.allowedTCPPorts = [ ];
     };
 
     # burter-jesse specific configuration
